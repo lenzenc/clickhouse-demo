@@ -5,6 +5,11 @@ A ClickHouse real-time analytics demo. AI associate-assistant agents work across
 errors, unanswered questions) to **store outcomes** (sales, phantom out-of-stocks,
 pickup SLA misses). All data is synthetic.
 
+![Dashboard tour and chaos demo](docs/media/dashboard-demo.gif)
+
+*A 50-second tour of every tab, then a broken tool showing up in the error rate and a slow
+trace. [Watch the full-quality video (MP4)](docs/media/dashboard-demo.mp4).*
+
 ## Run it
 
 Needs Docker, [uv](https://docs.astral.sh/uv/) and Node.
@@ -20,6 +25,34 @@ container **and its data volume**, then starts ClickHouse, seeds and runs the ap
 
 Or step by step: `make up`, `make setup`, `make seed`, then `make serve` and `make ui`
 in two terminals.
+
+## Screenshots
+
+**Fleet overview.** KPI tiles, sales against the same time last week, and a map of store health.
+
+![Fleet overview](docs/images/fleet.png)
+
+**Agents.** Latency percentiles, tool error rate, model cost, unanswered questions and runaway traces.
+
+![Agents](docs/images/agents.png)
+
+**Store ops.** Phantom out-of-stocks, pickup SLA, the pickup funnel and promo lift.
+
+![Store ops](docs/images/store-ops.png)
+
+**Adoption vs. outcomes.** One join across agent conversations and fulfilled orders, one dot per store.
+
+![Adoption vs. outcomes](docs/images/adoption.png)
+
+**Store drilldown.** Click a store on the map to see its sales, conversations, phantom stock and orders.
+
+![Store drilldown](docs/images/store-drilldown.png)
+
+**Chaos panel and trace waterfall.** Inject anomalies, then open a slow trace from the Agents tab.
+
+![Chaos panel](docs/images/chaos-panel.png)
+
+![Trace waterfall](docs/images/trace.png)
 
 ## Time
 
